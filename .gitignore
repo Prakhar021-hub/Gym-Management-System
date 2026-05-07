@@ -1,0 +1,5 @@
+environment/
+__pycache__/
+*.pyc
+.env
+gym.db
